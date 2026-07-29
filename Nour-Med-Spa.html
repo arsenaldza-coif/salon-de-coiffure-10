@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nour Med Spa — Institut de Beauté & Spa Médical | Alger</title>
+<meta name="description" content="Nour Med Spa, institut de beauté et spa médical au cœur d'Alger. Soins du visage, épilation laser, hammam traditionnel, massages. Réservez via WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/cormorant-garamond@latest/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/jost@latest/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/tajawal@latest/index.css">
+<style>
+:root{
+  --ink:#152a21; --forest:#1c3a2d; --forest-2:#245040; --sage:#8aa896; --sage-l:#e2eae3;
+  --gold:#c3a15f; --gold-l:#e6d3ab; --ivory:#f6f3ec; --white:#fffdf8;
+  --line:rgba(28,58,45,.14); --shadow:0 24px 60px -28px rgba(21,42,33,.42);
+  --display:'Cormorant Garamond',Georgia,serif; --body:'Jost',system-ui,sans-serif;
+  --r:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--ivory);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:'';position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(620px 420px at 88% 6%, rgba(195,161,95,.16), transparent 62%),
+  radial-gradient(720px 520px at 4% 90%, rgba(138,168,150,.20), transparent 62%),
+  var(--ivory)}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.display{font-family:var(--display);font-weight:600;line-height:1.04;letter-spacing:.4px}
+.display em{font-style:italic;color:var(--gold);font-weight:500}
+.container{width:min(1240px,92vw);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.eyebrow i{width:34px;height:1px;background:var(--gold);display:inline-block}
+.sec{padding:clamp(4rem,9vw,8rem) 0;position:relative;z-index:1}
+.sec-head{max-width:640px;margin-bottom:3rem}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.sec-head h2{font-size:clamp(2.1rem,4vw,3.4rem);margin-top:1rem;color:var(--forest)}
+.sec-head p{margin-top:1rem;color:#4d6157;font-size:1.04rem}
+
+/* progress + bubbles */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-l));z-index:300;transition:width .1s linear}
+#bubbles{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+#bubbles span{position:absolute;bottom:-70px;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(195,161,95,.30),rgba(138,168,150,.10));animation:rise linear infinite;filter:blur(.3px)}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}10%{opacity:.7}90%{opacity:.5}100%{transform:translateY(-112vh) translateX(40px);opacity:0}}
+
+/* top bar */
+.topbar{background:var(--forest);color:var(--sage-l);font-size:.8rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
+.topbar .tb-left,.topbar .tb-right{display:flex;gap:1.4rem;align-items:center}
+.topbar span{display:inline-flex;gap:.5rem;align-items:center}
+.topbar i{color:var(--gold)}
+.topbar .tb-social{display:flex;gap:.9rem}
+.topbar .tb-social a{transition:.3s}
+.topbar .tb-social a:hover{color:var(--gold)}
+
+/* header */
+header{position:sticky;top:0;z-index:150;transition:.4s;background:rgba(246,243,236,.0)}
+header.scrolled{background:rgba(246,243,236,.94);backdrop-filter:blur(14px);box-shadow:0 12px 34px -22px rgba(21,42,33,.4)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem}
+.brand-mark{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--gold-l);font-size:1.2rem;border:1px solid var(--gold);transition:.4s}
+.brand:hover .brand-mark{transform:rotate(360deg)}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-text b{font-family:var(--display);font-size:1.55rem;letter-spacing:.18em;color:var(--forest);font-weight:600}
+.brand-text small{font-size:.6rem;letter-spacing:.42em;color:var(--gold);text-transform:uppercase;margin-top:2px}
+.nav-links{display:flex;gap:2rem;align-items:center}
+.nav-links a{font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;font-weight:500;color:var(--forest);position:relative;padding:.3rem 0}
+.nav-links a::after{content:'';position:absolute;bottom:-2px;inset-inline-start:0;width:0;height:2px;background:var(--gold);transition:.35s}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.9rem}
+.lang-switch{display:flex;background:var(--sage-l);border-radius:30px;padding:3px;position:relative}
+.lang-btn{border:none;background:transparent;cursor:pointer;font-family:var(--body);font-size:.78rem;font-weight:600;padding:.4rem .8rem;border-radius:30px;color:var(--forest);transition:.3s;letter-spacing:.04em}
+.lang-btn.active{background:var(--forest);color:var(--gold-l)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--body);font-weight:500;letter-spacing:.05em;padding:.85rem 1.6rem;border-radius:40px;cursor:pointer;border:1px solid transparent;transition:.35s;font-size:.85rem;text-transform:uppercase}
+.btn-primary{background:var(--forest);color:var(--ivory)}
+.btn-primary:hover{background:var(--gold);color:var(--forest);transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(195,161,95,.7)}
+.btn-ghost{background:transparent;border-color:var(--forest);color:var(--forest)}
+.btn-ghost:hover{background:var(--forest);color:var(--ivory)}
+.btn-gold{background:var(--gold);color:var(--forest)}
+.btn-gold:hover{background:var(--forest);color:var(--gold-l)}
+.btn .fa-arrow-right{transition:.35s}
+.btn:hover .fa-arrow-right{transform:translateX(4px)}
+html[dir="rtl"] .btn:hover .fa-arrow-right{transform:translateX(-4px)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px}
+.burger span{width:26px;height:2px;background:var(--forest);transition:.35s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;z-index:1;padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,6vw,5rem)}
+.hero .container{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(2rem,5vw,4.5rem)}
+.hero-copy .eyebrow{margin-bottom:1.4rem}
+.hero-title{font-size:clamp(2.7rem,5.4vw,4.7rem);color:var(--forest);margin-bottom:1.4rem}
+.hero-title em{position:relative}
+.hero-title em::after{content:'';position:absolute;inset-inline-start:0;bottom:.08em;width:100%;height:.16em;background:var(--gold-l);z-index:-1;opacity:.6;border-radius:4px}
+.hero-txt{font-size:1.08rem;color:#4d6157;max-width:30rem;margin-bottom:2rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.hero-stats{display:flex;gap:2.4rem;flex-wrap:wrap;padding-top:1.8rem;border-top:1px solid var(--line)}
+.stat b{font-family:var(--display);font-size:2.5rem;color:var(--gold);font-weight:600;display:block;line-height:1}
+.stat span{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#5d7167}
+.hero-media{position:relative}
+.hero-media .arch{position:relative;border-radius:240px 240px 26px 26px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media .arch img{width:100%;height:clamp(380px,52vw,600px);object-fit:cover}
+.hero-media .frame{position:absolute;inset:0;border:2px solid var(--gold);border-radius:240px 240px 26px 26px;transform:translate(20px,20px);z-index:-1}
+.float-card{position:absolute;background:var(--white);border-radius:16px;padding:.9rem 1.1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.8rem;animation:floaty 5s ease-in-out infinite}
+.float-card .fc-ico{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--sage-l);color:var(--forest);font-size:1.05rem}
+.float-card b{font-size:.95rem;color:var(--forest);display:block;line-height:1.2}
+.float-card small{font-size:.72rem;color:#7a8d83}
+.fc-reviews{top:8%;inset-inline-start:-6%}
+.fc-cert{bottom:9%;inset-inline-end:-7%;animation-delay:1.4s}
+.fc-stars{color:var(--gold);font-size:.7rem;letter-spacing:2px}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.hero-deco{position:absolute;width:120px;height:120px;border:1px dashed var(--gold);border-radius:50%;top:-30px;inset-inline-end:30%;opacity:.5;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scroll-hint{position:absolute;bottom:1.4rem;inset-inline-start:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:#7a8d83}
+.scroll-hint .line{width:1px;height:42px;background:linear-gradient(var(--gold),transparent);animation:drop 2s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.marquee{background:var(--forest);color:var(--gold-l);overflow:hidden;padding:1.1rem 0;border-block:1px solid rgba(195,161,95,.25)}
+.marquee-track{display:flex;width:max-content;animation:scroll 30s linear infinite}
+html[dir="rtl"] .marquee-track{animation-direction:reverse}
+.m-group{display:flex;align-items:center}
+.m-group span{display:inline-flex;align-items:center;gap:1.4rem;padding:0 1.4rem;font-family:var(--display);font-size:1.5rem;letter-spacing:.04em;white-space:nowrap}
+.m-group span i{color:var(--gold);font-size:.7rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.about-media{position:relative}
+.about-media img{border-radius:var(--r);box-shadow:var(--shadow);height:540px;object-fit:cover;width:100%}
+.exp-badge{position:absolute;bottom:-26px;inset-inline-start:-26px;background:var(--gold);color:var(--forest);border-radius:var(--r);padding:1.4rem 1.8rem;text-align:center;box-shadow:var(--shadow)}
+.exp-badge b{font-family:var(--display);font-size:3rem;line-height:1;display:block;font-weight:700}
+.exp-badge span{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.about-media .leaf-deco{position:absolute;top:-30px;inset-inline-end:-20px;font-size:5rem;color:var(--sage);opacity:.4;transform:rotate(20deg)}
+.about-copy h2{font-size:clamp(2rem,3.6vw,3.1rem);color:var(--forest);margin:1rem 0 1.4rem}
+.about-copy p{color:#4d6157;margin-bottom:1rem}
+.feat-list{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin:1.8rem 0 2rem}
+.feat{display:flex;gap:.8rem;align-items:flex-start}
+.feat i{color:var(--gold);font-size:1.1rem;margin-top:3px}
+.feat b{display:block;color:var(--forest);font-size:.95rem;font-weight:600}
+.feat small{color:#7a8d83;font-size:.82rem}
+
+/* services */
+.services{background:linear-gradient(180deg,transparent,rgba(226,234,227,.4))}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.srv-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:2rem 1.8rem;transition:.45s;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.srv-card::before{content:'';position:absolute;top:0;inset-inline-start:0;width:100%;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:var(--origin,left);transition:.45s}
+html[dir="rtl"] .srv-card::before{transform-origin:right}
+.srv-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:transparent}
+.srv-card:hover::before{transform:scaleX(1)}
+.srv-ico{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:var(--sage-l);color:var(--forest);font-size:1.4rem;margin-bottom:1.3rem;transition:.45s}
+.srv-card:hover .srv-ico{background:var(--forest);color:var(--gold-l);transform:rotate(-8deg) scale(1.05)}
+.srv-card h3{font-family:var(--display);font-size:1.5rem;color:var(--forest);margin-bottom:.6rem;font-weight:600}
+.srv-card p{color:#5d7167;font-size:.92rem;flex:1}
+.srv-foot{display:flex;justify-content:space-between;align-items:center;margin-top:1.4rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.srv-price{font-size:.78rem;color:#7a8d83}
+.srv-price b{display:block;color:var(--gold);font-size:1.15rem;font-family:var(--display);font-weight:700}
+.srv-link{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--gold-l);transition:.35s}
+.srv-card:hover .srv-link{background:var(--gold);color:var(--forest)}
+.srv-featured{grid-row:span 2;padding:0;border:none;color:var(--ivory);min-height:100%}
+.srv-featured img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s}
+.srv-featured:hover img{transform:scale(1.06)}
+.srv-featured::before{display:none}
+.srv-featured .srv-overlay{position:relative;z-index:2;padding:2.2rem;display:flex;flex-direction:column;justify-content:flex-end;height:100%;background:linear-gradient(180deg,rgba(21,42,33,.05) 30%,rgba(21,42,33,.92));flex:1}
+.srv-featured h3{color:var(--ivory);font-size:2rem}
+.srv-featured p{color:var(--sage-l)}
+.srv-featured .srv-foot{border-color:rgba(255,255,255,.2)}
+.srv-featured .srv-price{color:var(--sage-l)}
+.srv-featured .srv-price b{color:var(--gold-l)}
+.srv-featured .srv-link{background:var(--gold);color:var(--forest)}
+.srv-badge{position:absolute;top:1.6rem;inset-inline-start:1.6rem;z-index:3;background:var(--gold);color:var(--forest);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:.4rem .9rem;border-radius:30px}
+
+/* gallery */
+.gal-filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.2rem;justify-content:center}
+.gal-filters button{background:transparent;border:1px solid var(--line);color:var(--forest);padding:.55rem 1.3rem;border-radius:30px;cursor:pointer;font-family:var(--body);font-size:.82rem;letter-spacing:.04em;transition:.3s;font-weight:500}
+.gal-filters button.active,.gal-filters button:hover{background:var(--forest);color:var(--gold-l);border-color:var(--forest)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:1rem}
+.g-item{position:relative;border-radius:var(--r);overflow:hidden;cursor:pointer;animation:gIn .55s ease both}
+.g-item.tall{grid-row:span 2}
+.g-item.wide{grid-column:span 2}
+.g-item.hide{display:none}
+@keyframes gIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.g-item:hover img{transform:scale(1.08)}
+.g-item figcaption{position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(21,42,33,.92));display:flex;flex-direction:column;justify-content:flex-end;padding:1.3rem;color:var(--ivory);opacity:0;transition:.4s}
+.g-item:hover figcaption{opacity:1}
+.g-item .g-cat{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-l)}
+.g-item .g-name{font-family:var(--display);font-size:1.3rem;font-weight:600}
+.g-item .g-zoom{position:absolute;top:1rem;inset-inline-end:1rem;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--forest);display:grid;place-items:center;transform:scale(0);transition:.4s}
+.g-item:hover .g-zoom{transform:scale(1)}
+
+/* reviews */
+.reviews{background:var(--forest);color:var(--ivory);position:relative;overflow:hidden}
+.reviews::before{content:'"';position:absolute;font-family:var(--display);font-size:34rem;color:rgba(195,161,95,.07);top:-6rem;inset-inline-start:4%;line-height:1}
+.reviews .sec-head h2{color:var(--ivory)}
+.reviews .sec-head p{color:var(--sage-l)}
+.reviews .eyebrow{color:var(--gold-l)}
+.reviews .eyebrow i{background:var(--gold-l)}
+.rev-viewport{overflow:hidden;position:relative;z-index:2}
+.rev-track{display:flex;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.rev-slide{min-width:100%;padding:0 1rem}
+.rev-card{background:rgba(255,255,255,.05);border:1px solid rgba(195,161,95,.22);border-radius:var(--r);padding:clamp(2rem,4vw,3.4rem);max-width:820px;margin-inline:auto;text-align:center;backdrop-filter:blur(4px)}
+.rev-card .stars{color:var(--gold);letter-spacing:4px;margin-bottom:1.4rem;font-size:1rem}
+.rev-card blockquote{font-family:var(--display);font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1.4;font-style:italic;color:var(--ivory);margin-bottom:1.8rem}
+.rev-author{display:flex;align-items:center;justify-content:center;gap:1rem}
+.rev-avatar{width:54px;height:54px;border-radius:50%;background:var(--gold);color:var(--forest);display:grid;place-items:center;font-family:var(--display);font-size:1.4rem;font-weight:700}
+.rev-author .meta{text-align:start}
+.rev-author b{display:block;color:var(--gold-l);font-size:1rem}
+.rev-author small{color:var(--sage);font-size:.8rem}
+.rev-controls{display:flex;justify-content:center;align-items:center;gap:1.4rem;margin-top:2.4rem;position:relative;z-index:2}
+.rev-controls button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(195,161,95,.4);background:transparent;color:var(--gold-l);cursor:pointer;transition:.3s;font-size:1rem}
+.rev-controls button:hover{background:var(--gold);color:var(--forest);border-color:var(--gold)}
+.rev-dots{display:flex;gap:.5rem}
+.rev-dots span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25);cursor:pointer;transition:.3s}
+.rev-dots span.active{background:var(--gold);width:26px;border-radius:6px}
+
+/* location */
+.loc-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:stretch}
+.loc-map{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);min-height:480px}
+.loc-map iframe{width:100%;height:100%;border:0;filter:saturate(.85) contrast(1.02)}
+.map-pin{position:absolute;top:1.4rem;inset-inline-start:1.4rem;background:var(--white);border-radius:14px;padding:.9rem 1.1rem;box-shadow:var(--shadow);display:flex;gap:.8rem;align-items:center;max-width:260px}
+.map-pin i{color:var(--gold);font-size:1.3rem}
+.map-pin b{display:block;color:var(--forest);font-size:.92rem}
+.map-pin small{color:#7a8d83;font-size:.76rem}
+.loc-info{background:var(--forest);color:var(--ivory);border-radius:var(--r);padding:clamp(2rem,4vw,3rem);display:flex;flex-direction:column}
+.loc-info h2{color:var(--ivory);font-size:clamp(1.8rem,3vw,2.6rem);margin:1rem 0 1.6rem}
+.loc-info .eyebrow{color:var(--gold-l)}
+.loc-info .eyebrow i{background:var(--gold-l)}
+.info-list{display:flex;flex-direction:column;gap:1.3rem;margin-bottom:2rem;flex:1}
+.info-row{display:flex;gap:1rem;align-items:flex-start}
+.info-row .ir-ico{width:46px;height:46px;border-radius:12px;background:rgba(195,161,95,.16);color:var(--gold-l);display:grid;place-items:center;flex-shrink:0;font-size:1.05rem}
+.info-row small{display:block;color:var(--sage);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.info-row b{color:var(--ivory);font-weight:500;font-size:.98rem}
+.loc-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.loc-cta .btn{flex:1;justify-content:center;min-width:140px}
+.btn-wa{background:#25d366;color:#fff}
+.btn-wa:hover{background:#1ebe5a;color:#fff;transform:translateY(-2px)}
+
+/* footer */
+footer{background:#10211a;color:var(--sage-l);padding:clamp(3rem,6vw,5rem) 0 0;position:relative;z-index:1}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:2.4rem;padding-bottom:3rem}
+.foot-brand .brand-text b{color:var(--ivory)}
+.foot-brand p{margin:1.2rem 0;color:#9fb3a8;font-size:.92rem;max-width:22rem}
+.foot-social{display:flex;gap:.7rem}
+.foot-social a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(195,161,95,.3);display:grid;place-items:center;color:var(--gold-l);transition:.3s}
+.foot-social a:hover{background:var(--gold);color:var(--forest);border-color:var(--gold);transform:translateY(-3px)}
+.foot-col h4{color:var(--ivory);font-family:var(--display);font-size:1.3rem;margin-bottom:1.2rem;font-weight:600}
+.foot-col ul li{margin-bottom:.7rem}
+.foot-col ul a{color:#9fb3a8;font-size:.9rem;transition:.3s;display:inline-flex;gap:.5rem;align-items:center}
+.foot-col ul a:hover{color:var(--gold-l);transform:translateX(4px)}
+html[dir="rtl"] .foot-col ul a:hover{transform:translateX(-4px)}
+.foot-news p{color:#9fb3a8;font-size:.9rem;margin-bottom:1.1rem}
+.foot-news form{display:flex;background:rgba(255,255,255,.06);border:1px solid rgba(195,161,95,.25);border-radius:40px;padding:4px}
+.foot-news input{flex:1;background:transparent;border:none;outline:none;color:var(--ivory);padding:.6rem 1rem;font-family:var(--body);font-size:.88rem}
+.foot-news input::placeholder{color:#7d9389}
+.foot-news button{border:none;background:var(--gold);color:var(--forest);width:42px;height:42px;border-radius:50%;cursor:pointer;transition:.3s}
+.foot-news button:hover{background:var(--gold-l)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding:1.4rem 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:#7d9389}
+
+/* whatsapp float */
+.wa-float{position:fixed;bottom:1.6rem;inset-inline-end:1.6rem;z-index:120;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:1.8rem;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:.3s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float::before{content:'';position:absolute;inset:0;border-radius:50%;background:#25d366;z-index:-1;animation:wapulse 2s infinite}
+@keyframes wapulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.7);opacity:0}}
+.wa-float .wa-tip{position:absolute;inset-inline-end:74px;background:var(--forest);color:var(--ivory);padding:.5rem .9rem;border-radius:10px;font-size:.78rem;white-space:nowrap;opacity:0;transform:translateX(10px);transition:.3s;pointer-events:none;font-family:var(--body)}
+html[dir="rtl"] .wa-float .wa-tip{transform:translateX(-10px)}
+.wa-float:hover .wa-tip{opacity:1;transform:translateX(0)}
+
+/* to top */
+#toTop{position:fixed;bottom:1.6rem;inset-inline-start:1.6rem;z-index:120;width:46px;height:46px;border-radius:50%;background:var(--forest);color:var(--gold-l);border:1px solid var(--gold);display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transition:.4s}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--gold);color:var(--forest)}
+
+/* toast */
+#toast{position:fixed;bottom:6rem;inset-inline-start:50%;transform:translateX(-50%) translateY(20px);background:var(--forest);color:var(--ivory);padding:.9rem 1.6rem;border-radius:40px;box-shadow:var(--shadow);z-index:400;opacity:0;transition:.4s;border:1px solid var(--gold);font-size:.9rem}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(16,33,26,.95);z-index:500;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:.4s;padding:2rem}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{max-width:88vw;max-height:82vh;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:scale(.94);transition:.4s}
+.lightbox.open img{transform:scale(1)}
+.lb-cap{position:absolute;bottom:5vh;left:50%;transform:translateX(-50%);color:var(--ivory);font-family:var(--display);font-size:1.4rem;text-align:center}
+.lb-cap small{display:block;color:var(--gold-l);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-family:var(--body);margin-bottom:.3rem}
+.lb-btn{position:absolute;background:rgba(255,255,255,.1);border:1px solid rgba(195,161,95,.4);color:var(--gold-l);width:52px;height:52px;border-radius:50%;cursor:pointer;font-size:1.3rem;transition:.3s;display:grid;place-items:center}
+.lb-btn:hover{background:var(--gold);color:var(--forest)}
+.lb-close{top:2rem;inset-inline-end:2rem}
+.lb-prev{top:50%;inset-inline-start:2rem;transform:translateY(-50%)}
+.lb-next{top:50%;inset-inline-end:2rem;transform:translateY(-50%)}
+.lb-count{position:absolute;top:2.4rem;inset-inline-start:2rem;color:var(--sage-l);font-size:.85rem;letter-spacing:.1em}
+
+/* mobile menu */
+.mobile-menu{position:fixed;inset:0;background:var(--forest);z-index:140;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;transform:translateY(-100%);transition:.55s cubic-bezier(.22,1,.36,1)}
+.mobile-menu.open{transform:none}
+.mobile-menu a{font-family:var(--display);font-size:2rem;color:var(--ivory);opacity:0;transform:translateY(20px);transition:.4s}
+.mobile-menu.open a{opacity:1;transform:none}
+.mobile-menu.open a:nth-child(1){transition-delay:.1s}
+.mobile-menu.open a:nth-child(2){transition-delay:.16s}
+.mobile-menu.open a:nth-child(3){transition-delay:.22s}
+.mobile-menu.open a:nth-child(4){transition-delay:.28s}
+.mobile-menu.open a:nth-child(5){transition-delay:.34s}
+.mobile-menu.open a:nth-child(6){transition-delay:.4s}
+.mobile-menu .lang-switch{margin-top:1rem}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* RTL adjustments */
+html[lang="ar"] body{font-family:'Tajawal',sans-serif}
+html[lang="ar"] .display,html[lang="ar"] .display em{font-family:'Tajawal',sans-serif;font-style:normal;font-weight:800}
+html[lang="ar"] *{letter-spacing:0 !important}
+html[lang="ar"] .brand-text b{font-weight:800}
+
+/* responsive */
+@media(max-width:1024px){
+  .nav-links{display:none}
+  .nav-actions .btn{display:none}
+  .burger{display:flex}
+  .hero .container{grid-template-columns:1fr;gap:3rem}
+  .hero-media{order:-1;max-width:480px;margin-inline:auto}
+  .hero-copy{text-align:center}
+  .hero-copy .eyebrow{justify-content:center}
+  .hero-txt{margin-inline:auto}
+  .hero-cta,.hero-stats{justify-content:center}
+  .about-grid{grid-template-columns:1fr;gap:3.5rem}
+  .about-media{max-width:520px;margin-inline:auto}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .srv-featured{grid-row:span 2}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .loc-grid{grid-template-columns:1fr}
+  .loc-map{min-height:360px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:2rem}
+}
+@media(max-width:640px){
+  .topbar .tb-right{display:none}
+  .services-grid{grid-template-columns:1fr}
+  .srv-featured{grid-row:auto;min-height:380px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+  .g-item.wide{grid-column:span 2}
+  .feat-list{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .float-card{padding:.7rem .9rem}
+  .fc-reviews{inset-inline-start:0}
+  .fc-cert{inset-inline-end:0}
+  .hero-stats{gap:1.4rem}
+  .stat b{font-size:2rem}
+  .foot-bottom{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="bubbles"></div>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left">
+      <span><i class="fa-solid fa-phone"></i><span data-i18n="top_phone">Tél :</span> +213 550 12 34 56</span>
+      <span><i class="fa-regular fa-clock"></i><span data-i18n="top_hours">Sam – Jeu : 9h – 19h</span></span>
+    </div>
+    <div class="tb-right">
+      <span><i class="fa-solid fa-location-dot"></i> Alger Centre, Algérie</span>
+      <div class="tb-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="container nav">
+    <a class="brand" href="#home">
+      <span class="brand-mark"><i class="fa-solid fa-spa"></i></span>
+      <span class="brand-text"><b data-i18n="logo_main">NOUR</b><small data-i18n="logo_sub">MED SPA</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#home" class="active" data-i18n="nav_home">Accueil</a>
+      <a href="#about" data-i18n="nav_about">À propos</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#gallery" data-i18n="nav_gallery">Galerie</a>
+      <a href="#reviews" data-i18n="nav_reviews">Témoignages</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Langue">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="ar">عربي</button>
+      </div>
+      <a href="#contact" class="btn btn-primary wa-link"><i class="fa-brands fa-whatsapp"></i><span data-i18n="nav_book">Réserver</span></a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" data-i18n="nav_home">Accueil</a>
+  <a href="#about" data-i18n="nav_about">À propos</a>
+  <a href="#services" data-i18n="nav_services">Services</a>
+  <a href="#gallery" data-i18n="nav_gallery">Galerie</a>
+  <a href="#reviews" data-i18n="nav_reviews">Témoignages</a>
+  <a href="#contact" data-i18n="nav_contact">Contact</a>
+  <div class="lang-switch">
+    <button class="lang-btn active" data-lang="fr">FR</button>
+    <button class="lang-btn" data-lang="ar">عربي</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow reveal"><i></i><span data-i18n="hero_eyebrow">Med Spa & Institut de Beauté — Alger</span></span>
+      <h1 class="hero-title display reveal" style="transition-delay:.1s"><span data-i18n="hero_t1">Votre beauté mérite</span> <em data-i18n="hero_t2">l'excellence</em></h1>
+      <p class="hero-txt reveal" style="transition-delay:.2s" data-i18n="hero_txt">Au cœur d'Alger, Nour Med Spa allie protocoles médicaux de pointe et rituels de bien-être ancestraux pour révéler l'éclat naturel de votre peau.</p>
+      <div class="hero-cta reveal" style="transition-delay:.3s">
+        <a href="#contact" class="btn btn-gold wa-link"><i class="fa-brands fa-whatsapp"></i><span data-i18n="hero_cta1">Réserver via WhatsApp</span></a>
+        <a href="#services" class="btn btn-ghost"><span data-i18n="hero_cta2">Découvrir nos soins</span><i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="hero-stats reveal" style="transition-delay:.4s">
+        <div class="stat"><b class="count" data-count="15" data-prefix="+">0</b><span data-i18n="stat1l">Années d'expérience</span></div>
+        <div class="stat"><b class="count" data-count="2500" data-prefix="+">0</b><span data-i18n="stat2l">Clientes satisfaites</span></div>
+        <div class="stat"><b class="count" data-count="4.9" data-dec="1">0</b><span data-i18n="stat3l">Note moyenne</span></div>
+      </div>
+    </div>
+    <div class="hero-media reveal" style="transition-delay:.2s">
+      <div class="hero-deco"></div>
+      <div class="frame"></div>
+      <div class="arch">
+        <img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/17370aba9-a681-4a86-935b-0589c49d2ed1.png" alt="Soin du visage chez Nour Med Spa">
+      </div>
+      <div class="float-card fc-reviews">
+        <div class="fc-ico"><i class="fa-solid fa-star"></i></div>
+        <div><div class="fc-stars">★★★★★</div><b>4.9 / 5</b><small data-i18n="badge_reviews">Avis Google</small></div>
+      </div>
+      <div class="float-card fc-cert">
+        <div class="fc-ico"><i class="fa-solid fa-certificate"></i></div>
+        <div><b data-i18n="badge_cert">Certifiée & agréée</b><small>ISO · Santé DZ</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span data-i18n="scroll_hint">Découvrir</span><span class="line"></span></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="m-group">
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m1">Soins du visage</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m2">Épilation laser</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m3">Hammam traditionnel</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m4">Massages relaxants</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m5">Manucure & beauté</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m6">Traitements anti-âge</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m7">Maquillage professionnel</b></span>
+    </div>
+    <div class="m-group">
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m1">Soins du visage</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m2">Épilation laser</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m3">Hammam traditionnel</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m4">Massages relaxants</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m5">Manucure & beauté</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m6">Traitements anti-âge</b></span>
+      <span><i class="fa-solid fa-star-of-life"></i><b data-i18n="m7">Maquillage professionnel</b></span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <i class="fa-solid fa-leaf leaf-deco"></i>
+      <img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/1ed14c250-6e07-4738-82d8-1d514093f065.png" alt="Intérieur de l'institut Nour Med Spa">
+      <div class="exp-badge"><b data-i18n="exp_big">15+</b><span data-i18n="exp_small">ans d'expérience</span></div>
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow reveal"><i></i><span data-i18n="about_eyebrow">À propos</span></span>
+      <h2 class="display reveal" style="transition-delay:.1s"><span data-i18n="about_t1">L'art du bien-être,</span> <em data-i18n="about_t2">depuis 2010</em></h2>
+      <p class="reveal" style="transition-delay:.15s" data-i18n="about_p1">Nour Med Spa est né d'une passion : offrir aux femmes algériennes un lieu d'exception où la science médicale rencontre la douceur des traditions orientales.</p>
+      <p class="reveal" style="transition-delay:.2s" data-i18n="about_p2">Notre équipe de dermatologues et esthéticiennes certifiées vous accompagne dans un parcours beauté sur-mesure, dans un cadre apaisant et confidentiel.</p>
+      <div class="feat-list reveal" style="transition-delay:.25s">
+        <div class="feat"><i class="fa-solid fa-microscope"></i><div><b data-i18n="feat1">Équipements médicaux</b><small data-i18n="feat1d">Technologie de dernière génération</small></div></div>
+        <div class="feat"><i class="fa-solid fa-leaf"></i><div><b data-i18n="feat2">Produits naturels</b><small data-i18n="feat2d">100% certifiés & bio</small></div></div>
+        <div class="feat"><i class="fa-solid fa-user-doctor"></i><div><b data-i18n="feat3">Équipe experte</b><small data-i18n="feat3d">Dermatologues & esthéticiennes</small></div></div>
+        <div class="feat"><i class="fa-solid fa-shield-heart"></i><div><b data-i18n="feat4">Confidentialité</b><small data-i18n="feat4d">Espaces privés & zen</small></div></div>
+      </div>
+      <a href="#services" class="btn btn-primary reveal" style="transition-delay:.3s"><span data-i18n="about_cta">En savoir plus</span><i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec services" id="services">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow"><i></i><span data-i18n="srv_eyebrow">Nos services</span></span>
+      <h2 class="display"><span data-i18n="srv_t1">Des soins pensés</span> <em data-i18n="srv_t2">pour vous</em></h2>
+      <p data-i18n="srv_intro">Une carte complète de protocoles médicaux et de rituels de beauté, adaptés à chaque type de peau.</p>
+    </div>
+    <div class="services-grid">
+      <article class="srv-card srv-featured reveal">
+        <img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/1dffc9eba-6426-4b6c-a21f-d2e8ae674f26.png" alt="Soin signature visage">
+        <span class="srv-badge" data-i18n="srv_pop">Le plus demandé</span>
+        <div class="srv-overlay">
+          <h3 class="display" data-i18n="s1t">Soin Signature Visage</h3>
+          <p data-i18n="s1d">Nettoyage profond, exfoliation douce et masque à l'argile pour une peau éclatante et repulpée.</p>
+          <div class="srv-foot">
+            <span class="srv-price"><span data-i18n="srv_from">dès</span><b data-i18n="s1p">3 500 DA</b></span>
+            <a href="#contact" class="srv-link wa-link" aria-label="Réserver"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="srv-card reveal" style="transition-delay:.05s">
+        <span class="srv-ico"><i class="fa-solid fa-bolt"></i></span>
+        <h3 data-i18n="s2t">Épilation laser</h3>
+        <p data-i18n="s2d">Technologie laser dernière génération pour une peau lisse, durablement et sans douleur.</p>
+        <div class="srv-foot"><span class="srv-price"><span data-i18n="srv_from">dès</span><b data-i18n="s2p">5 000 DA</b></span><a href="#contact" class="srv-link wa-link"><i class="fa-solid fa-arrow-right"></i></a></div>
+      </article>
+      <article class="srv-card reveal" style="transition-delay:.1s">
+        <span class="srv-ico"><i class="fa-solid fa-spa"></i></span>
+        <h3 data-i18n="s3t">Massage relaxant</h3>
+        <p data-i18n="s3d">Massage aux huiles chaudes pour libérer toutes les tensions du corps et de l'esprit.</p>
+        <div class="srv-foot"><span class="srv-price"><span data-i18n="srv_from">dès</span><b data-i18n="s3p">4 000 DA</b></span><a href="#contact" class="srv-link wa-link"><i class="fa-solid fa-arrow-right"></i></a></div>
+      </article>
+      <article class="srv-card reveal" style="transition-delay:.15s">
+        <span class="srv-ico"><i class="fa-solid fa-hot-tub-person"></i></span>
+        <h3 data-i18n="s4t">Hammam traditionnel</h3>
+        <p data-i18n="s4d">Rituel algérien authentique : vapeur, savon noir et gommage au miel naturel.</p>
+        <div class="srv-foot"><span class="srv-price"><span data-i18n="srv_from">dès</span><b data-i18n="s4p">2 500 DA</b></span><a href="#contact" class="srv-link wa-link"><i class="fa-solid fa-arrow-right"></i></a></div>
+      </article>
+      <article class="srv-card reveal" style="transition-delay:.2s">
+        <span class="srv-ico"><i class="fa-solid fa-hand-sparkles"></i></span>
+        <h3 data-i18n="s5t">Manucure & Pédicure</h3>
+        <p data-i18n="s5d">Soin complet des mains et pieds avec pose de vernis semi-permanent longue tenue.</p>
+        <div class="srv-foot"><span class="srv-price"><span data-i18n="srv_from">dès</span><b data-i18n="s5p">2 000 DA</b></span><a href="#contact" class="srv-link wa-link"><i class="fa-solid fa-arrow-right"></i></a></div>
+      </article>
+      <article class="srv-card reveal" style="transition-delay:.25s">
+        <span class="srv-ico"><i class="fa-solid fa-clock-rotate-left"></i></span>
+        <h3 data-i18n="s6t">Anti-âge & Peeling</h3>
+        <p data-i18n="s6d">Peeling médical et radiofréquence pour une peau visiblement plus jeune et ferme.</p>
+        <div class="srv-foot"><span class="srv-price"><span data-i18n="srv_from">dès</span><b data-i18n="s6p">6 000 DA</b></span><a href="#contact" class="srv-link wa-link"><i class="fa-solid fa-arrow-right"></i></a></div>
+      </article>
+      <article class="srv-card reveal" style="transition-delay:.3s">
+        <span class="srv-ico"><i class="fa-solid fa-brush"></i></span>
+        <h3 data-i18n="s7t">Maquillage pro</h3>
+        <p data-i18n="s7d">Maquillage professionnel pour mariages, hennés et grandes occasions.</p>
+        <div class="srv-foot"><span class="srv-price"><span data-i18n="srv_from">dès</span><b data-i18n="s7p">4 500 DA</b></span><a href="#contact" class="srv-link wa-link"><i class="fa-solid fa-arrow-right"></i></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow"><i></i><span data-i18n="gal_eyebrow">Galerie</span></span>
+      <h2 class="display"><span data-i18n="gal_t1">Plongez dans</span> <em data-i18n="gal_t2">notre univers</em></h2>
+    </div>
+    <div class="gal-filters reveal">
+      <button class="active" data-filter="all" data-i18n="f_all">Tout</button>
+      <button data-filter="soins" data-i18n="f_soins">Soins</button>
+      <button data-filter="spa" data-i18n="f_spa">Spa & Massage</button>
+      <button data-filter="hammam" data-i18n="f_hammam">Hammam</button>
+      <button data-filter="beauty" data-i18n="f_beauty">Beauté</button>
+    </div>
+    <div class="gallery-grid">
+      <figure class="g-item tall reveal" data-cat="soins"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/1dffc9eba-6426-4b6c-a21f-d2e8ae674f26.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_soins">Soins</span><span class="g-name" data-i18n="c1">Soin du visage signature</span></figcaption></figure>
+      <figure class="g-item reveal" data-cat="soins"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/110eff22b-4126-49db-96e7-e23e351e193e.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_soins">Soins</span><span class="g-name" data-i18n="c3">Épilation laser</span></figcaption></figure>
+      <figure class="g-item wide reveal" data-cat="spa"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/13d306b57-0933-471a-97b1-9e4a5bb016e7.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_spa">Spa & Massage</span><span class="g-name" data-i18n="c2">Massage aux pierres chaudes</span></figcaption></figure>
+      <figure class="g-item tall reveal" data-cat="hammam"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/1a7a61b2c-4c8a-4193-8702-c59f889704e5.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_hammam">Hammam</span><span class="g-name" data-i18n="c4">Hammam traditionnel</span></figcaption></figure>
+      <figure class="g-item reveal" data-cat="beauty"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/1452282e0-ec65-4deb-8384-2ac48417a3ff.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_beauty">Beauté</span><span class="g-name" data-i18n="c5">Manucure & beauté des mains</span></figcaption></figure>
+      <figure class="g-item reveal" data-cat="spa"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/16e83486d-2b41-4d42-8199-67df7ebd70a4.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_spa">Spa & Massage</span><span class="g-name" data-i18n="c6">Espace détente</span></figcaption></figure>
+      <figure class="g-item wide reveal" data-cat="spa"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/1ed14c250-6e07-4738-82d8-1d514093f065.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_spa">Spa & Massage</span><span class="g-name" data-i18n="c7">Notre institut</span></figcaption></figure>
+      <figure class="g-item reveal" data-cat="soins"><img src="https://image.qwenlm.ai/public_source/0087ce15-8a4f-452b-a8ce-4014dcc7fa66/17370aba9-a681-4a86-935b-0589c49d2ed1.png" alt="" loading="lazy"><span class="g-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span><figcaption><span class="g-cat" data-i18n="f_soins">Soins</span><span class="g-name" data-i18n="c8">Rituel de soins</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec reviews" id="reviews">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow"><i></i><span data-i18n="rev_eyebrow">Témoignages</span></span>
+      <h2 class="display"><span data-i18n="rev_t1">Ce que disent</span> <em data-i18n="rev_t2">nos clientes</em></h2>
+    </div>
+    <div class="rev-viewport reveal">
+      <div class="rev-track" id="revTrack">
+        <article class="rev-slide"><div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <blockquote data-i18n="r1">Une expérience merveilleuse du début à la fin ! Ma peau n'a jamais été aussi lumineuse. Une équipe professionnelle et une ambiance très apaisante.</blockquote>
+          <div class="rev-author"><div class="rev-avatar">A</div><div class="meta"><b data-i18n="r1n">Amel B.</b><small data-i18n="r1role">Cliente fidèle</small></div></div>
+        </div></article>
+        <article class="rev-slide"><div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <blockquote data-i18n="r2">Le meilleur spa d'Alger, je le recommande vivement. Les résultats du laser ont dépassé toutes mes attentes !</blockquote>
+          <div class="rev-author"><div class="rev-avatar">S</div><div class="meta"><b data-i18n="r2n">Sara K.</b><small data-i18n="r2role">Mariée</small></div></div>
+        </div></article>
+        <article class="rev-slide"><div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <blockquote data-i18n="r3">Le hammam traditionnel et le massage étaient une expérience inoubliable. Un endroit qui mérite vraiment le détour.</blockquote>
+          <div class="rev-author"><div class="rev-avatar">L</div><div class="meta"><b data-i18n="r3n">Lynda M.</b><small data-i18n="r3role">Cliente</small></div></div>
+        </div></article>
+      </div>
+    </div>
+    <div class="rev-controls reveal">
+      <button id="revPrev" aria-label="Précédent"><i class="fa-solid fa-chevron-left"></i></button>
+      <div class="rev-dots" id="revDots"><span class="active"></span><span></span><span></span></div>
+      <button id="revNext" aria-label="Suivant"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="sec" id="contact">
+  <div class="container">
+    <div class="loc-grid">
+      <div class="loc-map reveal">
+        <iframe src="https://maps.google.com/maps?q=Didouche%20Mourad%2C%20Alger%20Centre&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Localisation Nour Med Spa"></iframe>
+        <div class="map-pin"><i class="fa-solid fa-location-dot"></i><div><b data-i18n="logo_main">NOUR</b> <small data-i18n="logo_sub">MED SPA</small><br><small data-i18n="loc_addr_v">12 Rue Didouche Mourad, Alger Centre</small></div></div>
+      </div>
+      <div class="loc-info reveal" style="transition-delay:.1s">
+        <span class="eyebrow"><i></i><span data-i18n="loc_eyebrow">Nous trouver</span></span>
+        <h2 class="display"><span data-i18n="loc_t1">Venez nous</span> <em data-i18n="loc_t2">rendre visite</em></h2>
+        <div class="info-list">
+          <div class="info-row"><div class="ir-ico"><i class="fa-solid fa-location-dot"></i></div><div><small data-i18n="loc_addr_l">Adresse</small><b data-i18n="loc_addr_v">12 Rue Didouche Mourad, Alger Centre</b></div></div>
+          <div class="info-row"><div class="ir-ico"><i class="fa-solid fa-phone"></i></div><div><small data-i18n="loc_phone_l">Téléphone</small><b>+213 550 12 34 56</b></div></div>
+          <div class="info-row"><div class="ir-ico"><i class="fa-solid fa-envelope"></i></div><div><small data-i18n="loc_email_l">E-mail</small><b>contact@nourspa.dz</b></div></div>
+          <div class="info-row"><div class="ir-ico"><i class="fa-regular fa-clock"></i></div><div><small data-i18n="loc_hours_l">Horaires</small><b data-i18n="loc_hours_v">Sam – Jeu : 9h00 – 19h00</b><b data-i18n="loc_hours_v2">Vendredi : fermé</b></div></div>
+        </div>
+        <div class="loc-cta">
+          <a href="#contact" class="btn btn-wa wa-link"><i class="fa-brands fa-whatsapp"></i><span data-i18n="loc_cta_wa">WhatsApp</span></a>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Didouche+Mourad+Alger" target="_blank" rel="noopener" class="btn btn-gold"><i class="fa-solid fa-diamond-turn-right"></i><span data-i18n="loc_cta_dir">Itinéraire</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-spa"></i></span><span class="brand-text"><b data-i18n="logo_main">NOUR</b><small data-i18n="logo_sub">MED SPA</small></span></a>
+        <p data-i18n="foot_desc">Votre destination beauté & bien-être à Alger. Nous unissons l'expertise médicale et la touche orientale authentique.</p>
+        <div class="foot-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="WhatsApp" class="wa-link"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot_quick">Liens rapides</h4>
+        <ul>
+          <li><a href="#home"><i class="fa-solid fa-angle-right"></i><span data-i18n="nav_home">Accueil</span></a></li>
+          <li><a href="#about"><i class="fa-solid fa-angle-right"></i><span data-i18n="nav_about">À propos</span></a></li>
+          <li><a href="#services"><i class="fa-solid fa-angle-right"></i><span data-i18n="nav_services">Services</span></a></li>
+          <li><a href="#gallery"><i class="fa-solid fa-angle-right"></i><span data-i18n="nav_gallery">Galerie</span></a></li>
+          <li><a href="#contact"><i class="fa-solid fa-angle-right"></i><span data-i18n="nav_contact">Contact</span></a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot_srv">Nos soins</h4>
+        <ul>
+          <li><a href="#services"><i class="fa-solid fa-angle-right"></i><span data-i18n="s1t">Soin visage</span></a></li>
+          <li><a href="#services"><i class="fa-solid fa-angle-right"></i><span data-i18n="s2t">Épilation laser</span></a></li>
+          <li><a href="#services"><i class="fa-solid fa-angle-right"></i><span data-i18n="s3t">Massage</span></a></li>
+          <li><a href="#services"><i class="fa-solid fa-angle-right"></i><span data-i18n="s4t">Hammam</span></a></li>
+          <li><a href="#services"><i class="fa-solid fa-angle-right"></i><span data-i18n="s6t">Anti-âge</span></a></li>
+        </ul>
+      </div>
+      <div class="foot-col foot-news">
+        <h4 data-i18n="foot_news_t">Newsletter</h4>
+        <p data-i18n="foot_news_txt">Abonnez-vous pour recevoir nos offres exclusives et nouveautés.</p>
+        <form id="newsForm">
+          <input type="email" required data-i18n-ph="foot_ph" placeholder="Votre adresse e-mail">
+          <button type="submit" aria-label="S'abonner"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Nour Med Spa. <span data-i18n="foot_rights">Tous droits réservés.</span></span>
+      <span data-i18n="foot_made">Conçu avec ♥ à Alger</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="#contact" class="wa-float wa-link" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="wa-tip" data-i18n="wa_tip">Discutez avec nous</span>
+</a>
+
+<!-- TO TOP -->
+<button id="toTop" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Précédent"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Suivant"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="lb-cap"><small id="lbCat"></small><span id="lbName"></span></div>
+</div>
+
+<script>
+/* ---------- i18n ---------- */
+const T = {
+  fr: {
+    top_phone:`Tél :`, top_hours:`Sam – Jeu : 9h – 19h`,
+    logo_main:`NOUR`, logo_sub:`MED SPA`,
+    nav_home:`Accueil`, nav_about:`À propos`, nav_services:`Services`, nav_gallery:`Galerie`, nav_reviews:`Témoignages`, nav_contact:`Contact`, nav_book:`Réserver`,
+    hero_eyebrow:`Med Spa & Institut de Beauté — Alger`,
+    hero_t1:`Votre beauté mérite`, hero_t2:`l'excellence`,
+    hero_txt:`Au cœur d'Alger, Nour Med Spa allie protocoles médicaux de pointe et rituels de bien-être ancestraux pour révéler l'éclat naturel de votre peau.`,
+    hero_cta1:`Réserver via WhatsApp`, hero_cta2:`Découvrir nos soins`,
+    stat1l:`Années d'expérience`, stat2l:`Clientes satisfaites`, stat3l:`Note moyenne`,
+    badge_reviews:`Avis Google`, badge_cert:`Certifiée & agréée`, scroll_hint:`Découvrir`,
+    m1:`Soins du visage`, m2:`Épilation laser`, m3:`Hammam traditionnel`, m4:`Massages relaxants`, m5:`Manucure & beauté`, m6:`Traitements anti-âge`, m7:`Maquillage professionnel`,
+    about_eyebrow:`À propos`, about_t1:`L'art du bien-être,`, about_t2:`depuis 2010`,
+    about_p1:`Nour Med Spa est né d'une passion : offrir aux femmes algériennes un lieu d'exception où la science médicale rencontre la douceur des traditions orientales.`,
+    about_p2:`Notre équipe de dermatologues et esthéticiennes certifiées vous accompagne dans un parcours beauté sur-mesure, dans un cadre apaisant et confidentiel.`,
+    feat1:`Équipements médicaux`, feat1d:`Technologie de pointe`, feat2:`Produits naturels`, feat2d:`100% certifiés & bio`, feat3:`Équipe experte`, feat3d:`Dermatologues & esthéticiennes`, feat4:`Confidentialité`, feat4d:`Espaces privés & zen`,
+    about_cta:`En savoir plus`, exp_big:`15+`, exp_small:`ans d'expérience`,
+    srv_eyebrow:`Nos services`, srv_t1:`Des soins pensés`, srv_t2:`pour vous`,
+    srv_intro:`Une carte complète de protocoles médicaux et de rituels de beauté, adaptés à chaque type de peau.`,
+    srv_from:`dès`, srv_pop:`Le plus demandé`, srv_link:`Réserver`,
+    s1t:`Soin Signature Visage`, s1d:`Nettoyage profond, exfoliation douce et masque à l'argile pour une peau éclatante et repulpée.`, s1p:`3 500 DA`,
+    s2t:`Épilation laser`, s2d:`Technologie laser dernière génération pour une peau lisse, durablement et sans douleur.`, s2p:`5 000 DA`,
+    s3t:`Massage relaxant`, s3d:`Massage aux huiles chaudes pour libérer toutes les tensions du corps et de l'esprit.`, s3p:`4 000 DA`,
+    s4t:`Hammam traditionnel`, s4d:`Rituel algérien authentique : vapeur, savon noir et gommage au miel naturel.`, s4p:`2 500 DA`,
+    s5t:`Manucure & Pédicure`, s5d:`Soin complet des mains et pieds avec pose de vernis semi-permanent longue tenue.`, s5p:`2 000 DA`,
+    s6t:`Anti-âge & Peeling`, s6d:`Peeling médical et radiofréquence pour une peau visiblement plus jeune et ferme.`, s6p:`6 000 DA`,
+    s7t:`Maquillage pro`, s7d:`Maquillage professionnel pour mariages, hennés et grandes occasions.`, s7p:`4 500 DA`,
+    gal_eyebrow:`Galerie`, gal_t1:`Plongez dans`, gal_t2:`notre univers`,
+    f_all:`Tout`, f_soins:`Soins`, f_spa:`Spa & Massage`, f_hammam:`Hammam`, f_beauty:`Beauté`,
+    c1:`Soin du visage signature`, c2:`Massage aux pierres chaudes`, c3:`Épilation laser`, c4:`Hammam traditionnel`, c5:`Manucure & beauté des mains`, c6:`Espace détente`, c7:`Notre institut`, c8:`Rituel de soins`,
+    rev_eyebrow:`Témoignages`, rev_t1:`Ce que disent`, rev_t2:`nos clientes`,
+    r1:`Une expérience merveilleuse du début à la fin ! Ma peau n'a jamais été aussi lumineuse. Une équipe professionnelle et une ambiance très apaisante.`, r1n:`Amel B.`, r1role:`Cliente fidèle`,
+    r2:`Le meilleur spa d'Alger, je le recommande vivement. Les résultats du laser ont dépassé toutes mes attentes !`, r2n:`Sara K.`, r2role:`Mariée`,
+    r3:`Le hammam traditionnel et le massage étaient une expérience inoubliable. Un endroit qui mérite vraiment le détour.`, r3n:`Lynda M.`, r3role:`Cliente`,
+    loc_eyebrow:`Nous trouver`, loc_t1:`Venez nous`, loc_t2:`rendre visite`,
+    loc_addr_l:`Adresse`, loc_addr_v:`12 Rue Didouche Mourad, Alger Centre`,
+    loc_phone_l:`Téléphone`, loc_email_l:`E-mail`, loc_hours_l:`Horaires`,
+    loc_hours_v:`Sam – Jeu : 9h00 – 19h00`, loc_hours_v2:`Vendredi : fermé`,
+    loc_cta_wa:`WhatsApp`, loc_cta_dir:`Itinéraire`,
+    foot_desc:`Votre destination beauté & bien-être à Alger. Nous unissons l'expertise médicale et la touche orientale authentique.`,
+    foot_quick:`Liens rapides`, foot_srv:`Nos soins`, foot_contact:`Contact`,
+    foot_news_t:`Newsletter`, foot_news_txt:`Abonnez-vous pour recevoir nos offres exclusives et nouveautés.`, foot_ph:`Votre adresse e-mail`,
+    foot_rights:`Tous droits réservés.`, foot_made:`Conçu avec ♥ à Alger`,
+    wa_tip:`Discutez avec nous`,
+    wa_msg:`Bonjour, je souhaite prendre rendez-vous chez Nour Med Spa 🌿`,
+    news_ok:`Merci ! Inscription confirmée ✨`
+  },
+  ar: {
+    top_phone:`الهاتف:`, top_hours:`السبت – الخميس: 9ص – 7م`,
+    logo_main:`نور`, logo_sub:`سبا طبي`,
+    nav_home:`الرئيسية`, nav_about:`من نحن`, nav_services:`خدماتنا`, nav_gallery:`معرض الصور`, nav_reviews:`آراء العملاء`, nav_contact:`اتصل بنا`, nav_book:`احجزي`,
+    hero_eyebrow:`سبا طبي ومعهد جمال — الجزائر العاصمة`,
+    hero_t1:`جمالكِ يستحق`, hero_t2:`التميّز`,
+    hero_txt:`في قلب الجزائر العاصمة، يجمع نور سبا الطبي بين أحدث البروتوكولات الطبية وطقوس العناية العريقة لإبراز الإشراقة الطبيعية لبشرتك.`,
+    hero_cta1:`احجزي عبر واتساب`, hero_cta2:`اكتشفي علاجاتنا`,
+    stat1l:`سنة من الخبرة`, stat2l:`عميلة سعيدة`, stat3l:`متوسط التقييم`,
+    badge_reviews:`تقييمات جوجل`, badge_cert:`معتمدون ومرخّصون`, scroll_hint:`اكتشفي`,
+    m1:`تنظيف البشرة`, m2:`إزالة الشعر بالليزر`, m3:`حمّام تقليدي`, m4:`مساج استرخائي`, m5:`مانيكير وعناية`, m6:`علاجات مضادة للتجاعيد`, m7:`مكياج احترافي`,
+    about_eyebrow:`من نحن`, about_t1:`فنّ العناية والجمال،`, about_t2:`منذ 2010`,
+    about_p1:`وُلد نور سبا الطبي من شغف واحد: تقديم مكان استثنائي للمرأة الجزائرية يلتقي فيه العلم الطبي بنعومة التقاليد الشرقية.`,
+    about_p2:`يرافقك فريقنا من أطباء الجلد وأخصائيات التجميل المعتمدات في رحلة جمال مخصّصة، ضمن أجواء هادئة وخاصّة.`,
+    feat1:`أجهزة طبية`, feat1d:`تكنولوجيا حديثة`, feat2:`منتجات طبيعية`, feat2d:`معتمدة وعضوية 100%`, feat3:`فريق خبير`, feat3d:`أطباء جلد وأخصائيات`, feat4:`خصوصية تامة`, feat4d:`مساحات خاصّة وهادئة`,
+    about_cta:`تعرّفي أكثر`, exp_big:`+15`, exp_small:`سنة خبرة`,
+    srv_eyebrow:`خدماتنا`, srv_t1:`علاجات مصمّمة`, srv_t2:`خصيصاً لكِ`,
+    srv_intro:`قائمة كاملة من البروتوكولات الطبية وطقوس التجميل، تناسب كل أنواع البشرة.`,
+    srv_from:`ابتداءً من`, srv_pop:`الأكثر طلباً`, srv_link:`احجزي`,
+    s1t:`علاج الوجه المميّز`, s1d:`تنظيف عميق وتقشير لطيف وقناع الطين لبشرة مشرقة وممتلئة.`, s1p:`3500 دج`,
+    s2t:`إزالة الشعر بالليزر`, s2d:`تقنية ليزر حديثة لبشرة ناعمة ودائمة وبدون ألم.`, s2p:`5000 دج`,
+    s3t:`مساج استرخائي`, s3d:`مساج بالزيوت الدافئة لتحرير كل توترات الجسم والذهن.`, s3p:`4000 دج`,
+    s4t:`حمّام تقليدي`, s4d:`طقس جزائري أصيل: بخار، صابون بلدي وتقشير بالعسل الطبيعي.`, s4p:`2500 دج`,
+    s5t:`مانيكير وباديكير`, s5d:`عناية كاملة باليدين والقدمين مع طلاء جل يدوم طويلاً.`, s5p:`2000 دج`,
+    s6t:`مضاد للتجاعيد وتقشير`, s6d:`تقشير طبي وموجات الراديو لبشرة أكثر شباباً ونضارة.`, s6p:`6000 دج`,
+    s7t:`مكياج احترافي`, s7d:`مكياج احترافي للأعراس والحنّاء والمناسبات الكبرى.`, s7p:`4500 دج`,
+    gal_eyebrow:`معرض الصور`, gal_t1:`لحظات من`, gal_t2:`عالمنا`,
+    f_all:`الكل`, f_soins:`علاجات`, f_spa:`سبا ومساج`, f_hammam:`حمّام`, f_beauty:`جمال`,
+    c1:`علاج الوجه المميّز`, c2:`مساج بالحجارة الساخنة`, c3:`إزالة الشعر بالليزر`, c4:`حمّام تقليدي`, c5:`مانيكير وعناية باليدين`, c6:`ركن الاسترخاء`, c7:`معهدنا`, c8:`طقس العناية`,
+    rev_eyebrow:`آراء العملاء`, rev_t1:`ماذا تقول`, rev_t2:`عميلاتنا`,
+    r1:`تجربة رائعة من البداية إلى النهاية! بشرتي لم تكن بهذا النقاء من قبل. فريق محترف وأجواء مريحة جداً.`, r1n:`آمال ب.`, r1role:`عميلة دائمة`,
+    r2:`أفضل سبا في الجزائر العاصمة، أنصح به بشدة. نتائج الليزر فاقت كل توقعاتي!`, r2n:`سارة ق.`, r2role:`عروس`,
+    r3:`الحمّام التقليدي والمساج كانا تجربة لا تُنسى. مكان يستحق الزيارة بكل تأكيد.`, r3n:`ليندة م.`, r3role:`عميلة`,
+    loc_eyebrow:`موقعنا`, loc_t1:`تفضّلي`, loc_t2:`بزيارتنا`,
+    loc_addr_l:`العنوان`, loc_addr_v:`12 شارع ديدوش مراد، الجزائر الوسطى`,
+    loc_phone_l:`الهاتف`, loc_email_l:`البريد الإلكتروني`, loc_hours_l:`ساعات العمل`,
+    loc_hours_v:`السبت – الخميس: 9:00 – 19:00`, loc_hours_v2:`الجمعة: مغلق`,
+    loc_cta_wa:`واتساب`, loc_cta_dir:`الاتجاهات`,
+    foot_desc:`وجهتك الأولى للجمال والعناية في الجزائر. نجمع بين الخبرة الطبية واللمسة الشرقية الأصيلة.`,
+    foot_quick:`روابط سريعة`, foot_srv:`خدماتنا`, foot_contact:`تواصلي معنا`,
+    foot_news_t:`النشرة البريدية`, foot_news_txt:`اشتركي ليصلك كل جديد وعروضنا الحصرية.`, foot_ph:`بريدك الإلكتروني`,
+    foot_rights:`جميع الحقوق محفوظة.`, foot_made:`صُمّم بـ ♥ في الجزائر`,
+    wa_tip:`تحدّثي معنا`,
+    wa_msg:`مرحباً، أود حجز موعد في نور سبا الطبي 🌿`,
+    news_ok:`شكراً! تم التسجيل بنجاح ✨`
+  }
+};
+let curLang = 'fr';
+const WA_NUMBER = '213550123456';
+function setLang(lang){
+  curLang = lang;
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    if(T[lang][k] !== undefined) el.textContent = T[lang][k];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-ph');
+    if(T[lang][k] !== undefined) el.placeholder = T[lang][k];
+  });
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active', b.dataset.lang === lang));
+  document.querySelectorAll('.wa-link').forEach(a=>{
+    a.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(T[lang].wa_msg);
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+  // refresh carousel direction
+  if(typeof goToRev === 'function') goToRev(revIndex, false);
+}
+document.querySelectorAll('.lang-btn').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+/* ---------- bubbles ---------- */
+(function(){
+  const wrap = document.getElementById('bubbles');
+  for(let i=0;i<16;i++){
+    const s = document.createElement('span');
+    const size = 6 + Math.random()*42;
+    s.style.width = size+'px'; s.style.height = size+'px';
+    s.style.left = Math.random()*100+'%';
+    s.style.animationDuration = (14 + Math.random()*18)+'s';
+    s.style.animationDelay = (-Math.random()*20)+'s';
+    s.style.opacity = (0.25 + Math.random()*0.4);
+    wrap.appendChild(s);
+  }
+})();
+
+/* ---------- header / progress / toTop ---------- */
+const header = document.getElementById('header');
+const progress = document.getElementById('progress');
+const toTop = document.getElementById('toTop');
+addEventListener('scroll',()=>{
+  const y = scrollY;
+  header.classList.toggle('scrolled', y > 40);
+  const h = document.body.scrollHeight - innerHeight;
+  progress.style.width = (h>0 ? (y/h*100) : 0) + '%';
+  toTop.classList.toggle('show', y > 600);
+});
+toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+/* ---------- mobile menu ---------- */
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>{
+  burger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  burger.classList.remove('open'); mobileMenu.classList.remove('open'); document.body.style.overflow='';
+}));
+
+/* ---------- reveal on scroll ---------- */
+const rObs = new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); rObs.unobserve(e.target); } });
+},{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>rObs.observe(el));
+
+/* ---------- counters ---------- */
+const cObs = new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){ runCount(e.target); cObs.unobserve(e.target); } });
+},{threshold:.6});
+document.querySelectorAll('.count').forEach(el=>cObs.observe(el));
+function runCount(el){
+  const target = parseFloat(el.dataset.count);
+  const dec = +(el.dataset.dec || 0);
+  const pre = el.dataset.prefix || '';
+  const suf = el.dataset.suffix || '';
+  const dur = 1800, t0 = performance.now();
+  function step(t){
+    const p = Math.min((t-t0)/dur,1);
+    const ease = 1 - Math.pow(1-p,3);
+    el.textContent = pre + (target*ease).toFixed(dec) + suf;
+    if(p<1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+
+/* ---------- gallery filter ---------- */
+const gItems = [...document.querySelectorAll('.g-item')];
+document.querySelectorAll('.gal-filters button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.gal-filters button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    gItems.forEach(it=>{
+      const show = f==='all' || it.dataset.cat === f;
+      it.classList.toggle('hide', !show);
+      if(show){ it.style.animation='none'; void it.offsetWidth; it.style.animation=''; }
+    });
+  });
+});
+
+/* ---------- lightbox ---------- */
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbName = document.getElementById('lbName');
+const lbCat = document.getElementById('lbCat');
+const lbCount = document.getElementById('lbCount');
+let lbList = [], lbIndex = 0;
+function openLb(item){
+  lbList = gItems.filter(it=>!it.classList.contains('hide'));
+  lbIndex = lbList.indexOf(item);
+  updateLb();
+  lightbox.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function updateLb(){
+  const it = lbList[lbIndex];
+  lbImg.src = it.querySelector('img').src;
+  lbName.textContent = it.querySelector('.g-name').textContent;
+  lbCat.textContent = it.querySelector('.g-cat').textContent;
+  lbCount.textContent = (lbIndex+1) + ' / ' + lbList.length;
+}
+function lbMove(d){ lbIndex = (lbIndex + d + lbList.length) % lbList.length; updateLb(); }
+gItems.forEach(it=>it.addEventListener('click',()=>openLb(it)));
+document.getElementById('lbClose').addEventListener('click',closeLb);
+document.getElementById('lbPrev').addEventListener('click',()=>lbMove(-1));
+document.getElementById('lbNext').addEventListener('click',()=>lbMove(1));
+lightbox.addEventListener('click',e=>{ if(e.target===lightbox) closeLb(); });
+function closeLb(){ lightbox.classList.remove('open'); document.body.style.overflow=''; }
+addEventListener('keydown',e=>{
+  if(!lightbox.classList.contains('open')) return;
+  if(e.key==='Escape') closeLb();
+  if(e.key==='ArrowRight') lbMove(document.documentElement.dir==='rtl'?-1:1);
+  if(e.key==='ArrowLeft') lbMove(document.documentElement.dir==='rtl'?1:-1);
+});
+
+/* ---------- reviews carousel ---------- */
+const revTrack = document.getElementById('revTrack');
+const revSlides = revTrack.children.length;
+const revDots = document.getElementById('revDots');
+let revIndex = 0, revTimer;
+function goToRev(i, animate){
+  revIndex = (i + revSlides) % revSlides;
+  const rtl = document.documentElement.dir === 'rtl';
+  revTrack.style.transition = animate===false ? 'none' : '';
+  revTrack.style.transform = 'translateX(' + (rtl ? revIndex*100 : -revIndex*100) + '%)';
+  [...revDots.children].forEach((d,idx)=>d.classList.toggle('active', idx===revIndex));
+}
+document.getElementById('revNext').addEventListener('click',()=>{ goToRev(revIndex+1,true); resetRev(); });
+document.getElementById('revPrev').addEventListener('click',()=>{ goToRev(revIndex-1,true); resetRev(); });
+[...revDots.children].forEach((d,idx)=>d.addEventListener('click',()=>{ goToRev(idx,true); resetRev(); }));
+function resetRev(){ clearInterval(revTimer); revTimer = setInterval(()=>goToRev(revIndex+1,true), 5500); }
+resetRev();
+const revSection = document.getElementById('reviews');
+revSection.addEventListener('mouseenter',()=>clearInterval(revTimer));
+revSection.addEventListener('mouseleave',resetRev);
+
+/* ---------- newsletter ---------- */
+const toast = document.getElementById('toast');
+function showToast(msg){ toast.textContent = msg; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),3200); }
+document.getElementById('newsForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  e.target.reset();
+  showToast(T[curLang].news_ok);
+});
+
+/* ---------- active nav on scroll ---------- */
+const sections = ['home','about','services','gallery','reviews','contact'].map(id=>document.getElementById(id));
+const navLinks = document.querySelectorAll('.nav-links a');
+const navObs = new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(e.isIntersecting){
+      navLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href')==='#'+e.target.id));
+    }
+  });
+},{threshold:.5});
+sections.forEach(s=>{ if(s) navObs.observe(s); });
+
+/* ---------- init ---------- */
+document.getElementById('year').textContent = new Date().getFullYear();
+setLang('fr');
+</script>
+</body>
+</html>
